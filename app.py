@@ -118,7 +118,6 @@ def _render_coin_tab() -> None:
         uploaded_file = st.file_uploader(
             "PNG 또는 JPG 사진",
             type=("png", "jpg", "jpeg"),
-            max_upload_size=MAX_UPLOAD_SIZE_MB,
             key="coin_upload",
         )
         image_bytes = _image_bytes_from_upload(uploaded_file)
@@ -183,13 +182,11 @@ def _decode_diff_pair(
     upload_a = st.file_uploader(
         "사진 A (차이 위치를 클릭)",
         type=("png", "jpg", "jpeg"),
-        max_upload_size=MAX_UPLOAD_SIZE_MB,
         key="diff_upload_a",
     )
     upload_b = st.file_uploader(
         "사진 B",
         type=("png", "jpg", "jpeg"),
-        max_upload_size=MAX_UPLOAD_SIZE_MB,
         key="diff_upload_b",
     )
     bytes_a = _image_bytes_from_upload(upload_a)

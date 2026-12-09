@@ -3,7 +3,7 @@
 ## 현재 단계
 
 - 구현 단계 7: GitHub/Cloud 배포 준비
-- 상태: 공개 저장소 게시와 Community Cloud 배포를 완료했다. 공식 동전 규격 상세 출처 확인이 남아 있다.
+- 상태: 업로드 모드의 `max_upload_size` TypeError를 수정하고 로컬 테스트를 통과했다. Cloud 재배포 확인과 공식 동전 규격 상세 출처 확인이 남아 있다.
 
 ## 초기 문서 작성 및 입력 자료 확인
 
@@ -58,6 +58,7 @@
 
 ## 다음 단계
 
+- 수정 사항을 공개 저장소에 게시하고 Cloud 업로드 화면을 확인한다.
 - 한국은행·조폐공사의 공식 상세 규격 출처를 확인하고 PRD에 반영한다.
 
 ## 2026-12-09 단계 1: Python 환경과 프로젝트 골격
@@ -142,3 +143,11 @@
 - 사용자의 요청에 따라 앱의 커스텀 URL을 `coinApp0251`로 변경했다.
 - 변경 후 https://coinapp0251.streamlit.app/ 에서 앱 제목과 첫 예제 결과 760원, 동전 5개를 확인했다.
 - `README.md`와 이 상태 기록의 공개 앱 링크를 새 주소로 갱신했다.
+
+## 2026-12-09 사진 업로드 오류 수정
+
+- 재현: Streamlit 1.52.2에서 동전 업로드 또는 틀린 그림 사진 업로드 모드를 선택하면 `st.file_uploader` 호출이 `TypeError`를 발생시켰다.
+- 원인: `st.file_uploader`는 `max_upload_size` 인자를 지원하지 않는다. 동전 업로드와 게임의 파일 업로드 두 곳 모두 이 인자를 전달했다.
+- 수정: 세 `st.file_uploader` 호출에서 잘못된 인자를 제거했다. 20MB 제한은 `.streamlit/config.toml`의 `server.maxUploadSize = 20` 설정으로 유지했다.
+- 검증: `.venv\Scripts\python.exe -m pytest -q`: `15 passed in 2.59s`.
+- 다음 단계: 변경 사항을 GitHub에 게시한 뒤 Cloud에서 업로드 모드가 오류 없이 열리는지 확인한다.
