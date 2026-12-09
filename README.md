@@ -2,7 +2,7 @@
 
 Streamlit과 OpenCV를 사용해 한국 동전 사진의 합계를 계산하고, 두 사진의 차이를 찾는 연습용 앱입니다. 딥러닝을 사용하지 않습니다.
 
-공개 앱: [coinApp Community Cloud](https://coinapp-6jozr887bu75hfes36hybj.streamlit.app/)
+공개 앱: [coinApp Community Cloud](https://coinapp0251.streamlit.app/)
 
 ## 실행
 

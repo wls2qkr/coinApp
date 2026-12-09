@@ -32,7 +32,7 @@
 - 현행 10원과 옛 10원을 모두 지원한다.
 - GitHub 저장소는 공개 `wls2qkr/coinApp`으로 변경되었다.
 - 사용자가 합성 예제 PNG의 공개 저장소 포함을 승인했다.
-- Streamlit Community Cloud 배포 완료: https://coinapp-6jozr887bu75hfes36hybj.streamlit.app/
+- Streamlit Community Cloud 배포 완료: https://coinapp0251.streamlit.app/
 
 ## 2026-12-09 단계 7: 공개 저장소 게시 완료
 
@@ -50,7 +50,7 @@
 ## 2026-12-09 단계 7: Community Cloud 배포 완료
 
 - `wls2qkr/coinApp`의 `main` 브랜치와 `app.py`를 Streamlit Community Cloud에 연결했다.
-- 공개 앱: https://coinapp-6jozr887bu75hfes36hybj.streamlit.app/
+- 공개 앱: https://coinapp0251.streamlit.app/
 - Cloud 로그에서 의존성 설치와 앱 시작을 확인했다. 런타임 Python은 3.14.10이다.
 - 배포 화면에서 제목과 동전 인식 탭을 확인했다. 첫 예제의 결과는 760원, 동전 5개였다.
 - 틀린 그림 찾기 탭에서 예제 1의 차이 5개와 60초 제한을 확인했다.
@@ -136,3 +136,9 @@
 - 사용자가 이 공개 저장소에 앱과 합성 예제 이미지를 포함하는 것을 명시적으로 승인했다.
 - 아직 원격 저장소에 파일을 추가하거나 덮어쓰지 않았다.
 - Cloud 업로드 사진의 메모리 내 일시 처리는 별도로 승인받았다. 파일 저장과 외부 API 전송은 금지한다.
+
+## 2026-12-09 Community Cloud URL 변경
+
+- 사용자의 요청에 따라 앱의 커스텀 URL을 `coinApp0251`로 변경했다.
+- 변경 후 https://coinapp0251.streamlit.app/ 에서 앱 제목과 첫 예제 결과 760원, 동전 5개를 확인했다.
+- `README.md`와 이 상태 기록의 공개 앱 링크를 새 주소로 갱신했다.
