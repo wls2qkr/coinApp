@@ -3,7 +3,7 @@
 ## 현재 단계
 
 - 구현 단계 7: GitHub/Cloud 배포 준비
-- 상태: 로컬 구현과 최종 테스트 완료. GitHub 인증됨. 공개 `coinApp` 저장소 사용 및 합성 예제 공개가 승인됨.
+- 상태: 공개 `coinApp` 저장소의 `main`에 게시 완료. Community Cloud 배포와 공식 동전 규격 상세 출처 확인이 남아 있다.
 
 ## 완료한 작업
 
@@ -34,10 +34,23 @@
 - 사용자가 합성 예제 PNG의 공개 저장소 포함을 승인했다.
 - Streamlit Community Cloud 실제 배포까지 진행한다. 계정 연결 시 사용자 확인이 필요하다.
 
+## 2026-12-09 단계 7: 공개 저장소 게시 완료
+
+- 원격 `main`의 기존 두 커밋을 보존하고 로컬 프로젝트 이력을 병합했다.
+- 앱, 문서, 테스트, 승인된 합성 예제와 정답 CSV를 `wls2qkr/coinApp` 공개 저장소의 `main`에 게시했다.
+- 공개 원격 커밋: `d3b6fdc1dbfe9288e27771958be8ba22abc3e04c`.
+- 검증:
+  - `.venv\Scripts\python.exe -m pytest -q`: `13 passed in 1.49s`
+  - 원격 `main` SHA와 로컬 `HEAD` 일치, 작업 트리 깨끗함 확인
+- Git HTTPS 인증은 이 저장소에만 `gh auth git-credential`을 설정해 해결했다. 사용자 전역 설정은 변경하지 않았다.
+- 남은 작업:
+  - 한국은행·조폐공사 공식 상세 규격 출처 확인
+  - Community Cloud 계정 연결 및 배포
+
 ## 다음 단계
 
-- 기존 `coinApp` 원격 파일을 확인한 뒤 필요한 파일만 게시한다.
-- 공개 저장소 연결 후 Streamlit Community Cloud 배포를 진행한다.
+- 한국은행·조폐공사의 동전 규격 상세 출처를 확인한다.
+- 사용자 계정 연결 후 Streamlit Community Cloud 배포를 진행한다.
 
 ## 2026-12-09 단계 1: Python 환경과 프로젝트 골격
 
